@@ -1,0 +1,2 @@
+# symbolic-differentiation
+Computational mathematics
